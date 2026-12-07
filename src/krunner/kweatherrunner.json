@@ -35,6 +35,7 @@
                 "Name[sv]": "Han Young",
                 "Name[tr]": "Han Young",
                 "Name[uk]": "Han Young",
+                "Name[uz]": "Han Young",
                 "Name[zh_CN]": "Han Young",
                 "Name[zh_TW]": "Han Young"
             },
@@ -72,6 +73,7 @@
                 "Name[sv]": "Devin Lin",
                 "Name[tr]": "Devin Lin",
                 "Name[uk]": "Devin Lin",
+                "Name[uz]": "Devin Lin",
                 "Name[zh_CN]": "Devin Lin",
                 "Name[zh_TW]": "Devin Lin"
             },
@@ -109,6 +111,7 @@
                 "Name[sv]": "Arran Ubels",
                 "Name[tr]": "Arran Ubels",
                 "Name[uk]": "Arran Ubels",
+                "Name[uz]": "Arran Ubels",
                 "Name[zh_CN]": "Arran Ubels",
                 "Name[zh_TW]": "Arran Ubels"
             }
@@ -146,6 +149,7 @@
         "Description[tr]": "Hava durumu çalıştırıcısı",
         "Description[ug]": "ھاۋارايىدىن مەلۇمات ئىجرا قىلغۇچ",
         "Description[uk]": "Показ прогнозу погоди",
+        "Description[uz]": "Ob-havo maʼlumotini işga tuşiruvçi",
         "Description[zh_CN]": "天气预报 Runner 程序",
         "Description[zh_TW]": "氣象預報 runner",
         "Icon": "org.kde.kweather",
@@ -182,6 +186,7 @@
         "Name[tr]": "Hava Durumu",
         "Name[ug]": "ھاۋا رايى",
         "Name[uk]": "Погода",
+        "Name[uz]": "Ob-havo",
         "Name[zh_CN]": "天气",
         "Name[zh_TW]": "天氣",
         "Version": "1.0"
