@@ -56,6 +56,7 @@
   <name xml:lang="tr">Hava Durumu</name>
   <name xml:lang="ug">ھاۋا رايى</name>
   <name xml:lang="uk">Погода</name>
+  <name xml:lang="uz">Ob-havo</name>
   <name xml:lang="zh-CN">天气</name>
   <name xml:lang="zh-TW">天氣</name>
   <summary>View real-time weather forecasts</summary>
@@ -100,6 +101,7 @@
   <summary xml:lang="sv">Visa väderprognoser i realtid</summary>
   <summary xml:lang="tr">Gerçek Zamanlı Hava Durumu Tahminleri</summary>
   <summary xml:lang="uk">Перегляд інтерактивних прогнозів погоди</summary>
+  <summary xml:lang="uz">Haqiqiy vaqtdagi ob-havo maʼlumotlarini köriş</summary>
   <summary xml:lang="zh-CN">查看实时天气预报</summary>
   <summary xml:lang="zh-TW">查看即時天氣預報</summary>
   <developer id="org.kde">
@@ -161,6 +163,7 @@
     <p xml:lang="sv">Ett konvergent väderprogram för Plasma. Har enkla och dynamiskt animerade vyer för prognoser och annan information.</p>
     <p xml:lang="tr">Plasma için yakınsak bir hava durumu uygulaması. Tahminleri ve diğer bilgileri göstermek için düz ve devingen/canlandırılmış görünümlere sahiptir.</p>
     <p xml:lang="uk">Зручна програма для показу прогнозів погоди для Плазми. Передбачено простий і динамічний/анімований режими перегляду для показу прогнозів погоди та іншої інформації.</p>
+    <p xml:lang="uz">Plasma uçun konvergent ob-havo ilovasi. Ob-havo maʼlumotlari va boşqa axborotlarni körsatiş uçun tekis va dinamik/animatsiyali körinişlarga ega.</p>
     <p xml:lang="zh-CN">一款针对 Plasma 设计的桌面/移动平台通用天气预报应用。它可通过扁平视图、动态/动画视图来展示天气预报以及其他信息。</p>
     <p xml:lang="zh-TW">一個 Plasma 用的跨平台天氣應用程式。提供天氣預報和其他資訊的扁平及動態檢視。</p>
   </description>
@@ -211,6 +214,7 @@
       <caption xml:lang="sv">Skrivbord dynamisk vy</caption>
       <caption xml:lang="tr">Masaüstü devingen görünüm</caption>
       <caption xml:lang="uk">Динамічний вигляд на комп'ютері</caption>
+      <caption xml:lang="uz">Iş stoli dinamik körinişi</caption>
       <caption xml:lang="zh-CN">桌面端动态视图</caption>
       <caption xml:lang="zh-TW">桌面版動態檢視</caption>
       <image>https://cdn.kde.org/screenshots/kweather/kweather-desktop-dynamic.png</image>
@@ -250,6 +254,7 @@
       <caption xml:lang="sv">Skrivbord välkomstskärm</caption>
       <caption xml:lang="tr">Masaüstü karşılama ekranı</caption>
       <caption xml:lang="uk">Сторінка вітання стільниці</caption>
+      <caption xml:lang="uz">Iş stoli xuş kelibsiz ekrani</caption>
       <caption xml:lang="zh-CN">桌面欢迎屏幕</caption>
       <caption xml:lang="zh-TW">桌面版歡迎畫面</caption>
       <image>https://cdn.kde.org/screenshots/kweather/kweather-desktop-startup.png</image>
@@ -300,6 +305,7 @@
       <caption xml:lang="sv">Skrivbord dynamisk vy</caption>
       <caption xml:lang="tr">Masaüstü devingen görünüm</caption>
       <caption xml:lang="uk">Динамічний вигляд на комп'ютері</caption>
+      <caption xml:lang="uz">Iş stoli dinamik körinişi</caption>
       <caption xml:lang="zh-CN">桌面端动态视图</caption>
       <caption xml:lang="zh-TW">桌面版動態檢視</caption>
       <image>https://cdn.kde.org/screenshots/kweather/kweather-desktop-dynamic2.png</image>
@@ -339,6 +345,7 @@
       <caption xml:lang="sv">Skrivbord enkel vy</caption>
       <caption xml:lang="tr">Masaüstü düz görünüm</caption>
       <caption xml:lang="uk">Простий перегляд на робочій станції</caption>
+      <caption xml:lang="uz">Iş stoli tekis körinişi</caption>
       <caption xml:lang="zh-CN">桌面扁平视图</caption>
       <caption xml:lang="zh-TW">桌面版扁平檢視</caption>
       <image>https://cdn.kde.org/screenshots/kweather/kweather-desktop-flat.png</image>
@@ -378,6 +385,7 @@
       <caption xml:lang="sv">Skrivbord enkel vy</caption>
       <caption xml:lang="tr">Masaüstü düz görünüm</caption>
       <caption xml:lang="uk">Простий перегляд на робочій станції</caption>
+      <caption xml:lang="uz">Iş stoli tekis körinişi</caption>
       <caption xml:lang="zh-CN">桌面扁平视图</caption>
       <caption xml:lang="zh-TW">桌面版扁平檢視</caption>
       <image>https://cdn.kde.org/screenshots/kweather/kweather-desktop-flat2.png</image>
@@ -428,6 +436,7 @@
       <caption xml:lang="sv">Mobil dynamisk vy</caption>
       <caption xml:lang="tr">Taşınabilir devingen görünüm</caption>
       <caption xml:lang="uk">Динамічний вигляд на мобільному пристрої</caption>
+      <caption xml:lang="uz">Mobil dinamik köriniş</caption>
       <caption xml:lang="zh-CN">移动端动态视图</caption>
       <caption xml:lang="zh-TW">行動版動態檢視</caption>
       <image>https://cdn.kde.org/screenshots/kweather/kweather-mobile-dynamic.png</image>
@@ -467,6 +476,7 @@
       <caption xml:lang="sv">Mobil välkomstskärm</caption>
       <caption xml:lang="tr">Taşınabilir karşılama ekranı</caption>
       <caption xml:lang="uk">Сторінка вітання для мобільних пристроїв</caption>
+      <caption xml:lang="uz">Mobil xuş kelibsiz ekrani</caption>
       <caption xml:lang="zh-CN">手机欢迎屏幕</caption>
       <caption xml:lang="zh-TW">行動版歡迎畫面</caption>
       <image>https://cdn.kde.org/screenshots/kweather/kweather-mobile-startup.png</image>
@@ -517,6 +527,7 @@
       <caption xml:lang="sv">Mobil dynamisk vy</caption>
       <caption xml:lang="tr">Taşınabilir devingen görünüm</caption>
       <caption xml:lang="uk">Динамічний вигляд на мобільному пристрої</caption>
+      <caption xml:lang="uz">Mobil dinamik köriniş</caption>
       <caption xml:lang="zh-CN">移动端动态视图</caption>
       <caption xml:lang="zh-TW">行動版動態檢視</caption>
       <image>https://cdn.kde.org/screenshots/kweather/kweather-mobile-dynamic2.png</image>
@@ -567,6 +578,7 @@
       <caption xml:lang="sv">Mobil enkel vy</caption>
       <caption xml:lang="tr">Taşınabilir düz görünüm</caption>
       <caption xml:lang="uk">Простий вигляд на мобільному пристрої</caption>
+      <caption xml:lang="uz">Mobil tekis köriniş</caption>
       <caption xml:lang="zh-CN">移动端扁平视图</caption>
       <caption xml:lang="zh-TW">行動版扁平檢視</caption>
       <image>https://cdn.kde.org/screenshots/kweather/kweather-mobile-flat.png</image>
@@ -617,6 +629,7 @@
       <caption xml:lang="sv">Mobil enkel vy</caption>
       <caption xml:lang="tr">Taşınabilir düz görünüm</caption>
       <caption xml:lang="uk">Простий вигляд на мобільному пристрої</caption>
+      <caption xml:lang="uz">Mobil tekis köriniş</caption>
       <caption xml:lang="zh-CN">移动端扁平视图</caption>
       <caption xml:lang="zh-TW">行動版扁平檢視</caption>
       <image>https://cdn.kde.org/screenshots/kweather/kweather-mobile-flat2.png</image>
@@ -729,6 +742,7 @@
           <li xml:lang="sv">Förbättringar av användargränssnitt och felrättningar</li>
           <li xml:lang="tr">Kullanıcı arayüzü iyileştirmeleri ve hata düzeltmeleri</li>
           <li xml:lang="uk">Удосконалення інтерфейсу користувача та виправлення вад</li>
+          <li xml:lang="uz">Foydalanuvçi interfeysi yaxşilaşlari va xatolarni tuzatiş</li>
           <li xml:lang="zh-CN">用户界面改进和程序缺陷修复</li>
           <li xml:lang="zh-TW">使用者介面改善與錯誤修正</li>
         </ul>
@@ -770,6 +784,7 @@
           <li xml:lang="sv">Förbättringar av användargränssnitt och felrättningar</li>
           <li xml:lang="tr">Kullanıcı arayüzü iyileştirmeleri ve hata düzeltmeleri</li>
           <li xml:lang="uk">Удосконалення інтерфейсу користувача та виправлення вад</li>
+          <li xml:lang="uz">Foydalanuvçi interfeysi yaxşilaşlari va xatolarni tuzatiş</li>
           <li xml:lang="zh-CN">用户界面改进和程序缺陷修复</li>
           <li xml:lang="zh-TW">使用者介面改善與錯誤修正</li>
         </ul>
@@ -811,6 +826,7 @@
           <li xml:lang="sv">Förbättringar av användargränssnitt och felrättningar</li>
           <li xml:lang="tr">Kullanıcı arayüzü iyileştirmeleri ve hata düzeltmeleri</li>
           <li xml:lang="uk">Удосконалення інтерфейсу користувача та виправлення вад</li>
+          <li xml:lang="uz">Foydalanuvçi interfeysi yaxşilaşlari va xatolarni tuzatiş</li>
           <li xml:lang="zh-CN">用户界面改进和程序缺陷修复</li>
           <li xml:lang="zh-TW">使用者介面改善與錯誤修正</li>
         </ul>
@@ -852,6 +868,7 @@
         <p xml:lang="tr">Değişiklikler:</p>
         <p xml:lang="ug">ئۆزگىرىش:</p>
         <p xml:lang="uk">Зміни:</p>
+        <p xml:lang="uz">Özgarişlar:</p>
         <p xml:lang="zh-CN">更改：</p>
         <p xml:lang="zh-TW">變更：</p>
         <ul>
@@ -886,6 +903,7 @@
           <li xml:lang="sv">Prestandaförbättringar i dynamisk vy</li>
           <li xml:lang="tr">Devingen görünümde başarım iyileştirmeleri</li>
           <li xml:lang="uk">Удосконалення швидкодії у динамічному режимі перегляду</li>
+          <li xml:lang="uz">Dinamik körinişda unumdorlikni oşiriş</li>
           <li xml:lang="zh-CN">动态视图的性能改进</li>
           <li xml:lang="zh-TW">改善動態檢視的效能</li>
           <li>Dynamic view action bar rewritten to be inline to content</li>
@@ -918,6 +936,7 @@
           <li xml:lang="sv">Åtgärdsraden för dynamisk visning omskriven så att den är tillsammans med innehåll</li>
           <li xml:lang="tr">Devingen görünüm eylem çubuğu, içeriğe paralel olacak şekilde yeniden yazıldı.</li>
           <li xml:lang="uk">Переписано панель дій динамічного перегляду так, щоб вона лишалася в одному рядку зі вмістом</li>
+          <li xml:lang="uz">Dinamik köriniş amal paneli kontent bilan bir qatorda bölişi uçun qayta yozildi</li>
           <li xml:lang="zh-CN">动态视图操作栏重写为内嵌内容</li>
           <li xml:lang="zh-TW">重寫動態檢視的動作列來與內容放在一起</li>
           <li>Allow setting non-current location in default forecasts page</li>
@@ -950,6 +969,7 @@
           <li xml:lang="sv">Tillåt inställning av andra platser än den aktuella på standardprognossidan</li>
           <li xml:lang="tr">Varsayılan tahminler sayfasında geçerli olmayan bir konum ayarlanmasına izin veriliyor.</li>
           <li xml:lang="uk">Уможливлено встановлення місця, відмінного від поточного, на сторінці типових прогнозів</li>
+          <li xml:lang="uz">Andoza ob-havo sahifasida joriy bölmagan joylaşuvni örnatişga ruxsat beriş</li>
           <li xml:lang="zh-CN">允许在默认预报页面设置为非当前地理位置</li>
           <li xml:lang="zh-TW">允許在預設預報頁面設定非目前所在的位置</li>
           <li>Added ability to fetch temperature units from system locale</li>
@@ -982,6 +1002,7 @@
           <li xml:lang="sv">Tillägg av möjlighet att hämta temperaturenheter från systemets landsinställning</li>
           <li xml:lang="tr">Sistem yerel ayarlarından sıcaklık birimlerini alma özelliği eklendi.</li>
           <li xml:lang="uk">Додано можливість отримання температурної шкали з загальносистемної локалі</li>
+          <li xml:lang="uz">Tizim lokalidan harorat birliklarini oliş imkoniyati qöşildi</li>
           <li xml:lang="zh-CN">新增从系统区域设置中获取温度单位的功能</li>
           <li xml:lang="zh-TW">新增從系統地域取得溫度單位設定值的功能</li>
           <li>Fixed timezone format not being correctly read for local location time</li>
@@ -1014,6 +1035,7 @@
           <li xml:lang="sv">Rättade att tidszonens format inte lästes korrekt för lokal tid</li>
           <li xml:lang="tr">Yerel konum saati için saat dilimi biçiminin doğru okunamaması sorunu düzeltildi.</li>
           <li xml:lang="uk">Виправлено читання формату часового поясу для місцевого часу</li>
+          <li xml:lang="uz">Mahalliy joylaşuv vaqti uçun vaqt mintaqasi formati töğri öqilmasligi tuzatildi</li>
           <li xml:lang="zh-CN">修复了无法从本地位置时间正确读取时区格式</li>
           <li xml:lang="zh-TW">修正時區格式沒有為本地時間正確讀取的問題</li>
         </ul>
@@ -1057,6 +1079,7 @@
         <p xml:lang="tr">Değişiklikler:</p>
         <p xml:lang="ug">ئۆزگىرىش:</p>
         <p xml:lang="uk">Зміни:</p>
+        <p xml:lang="uz">Özgarişlar:</p>
         <p xml:lang="zh-CN">更改：</p>
         <p xml:lang="zh-TW">變更：</p>
         <ul>
@@ -1091,6 +1114,7 @@
           <li xml:lang="sv">Skrev om väderplasmoiden</li>
           <li xml:lang="tr">Hava durumu Plasmoid’i yeniden yazıldı.</li>
           <li xml:lang="uk">Переписано плазмоїд погоди</li>
+          <li xml:lang="uz">Ob-havo plazmoidi qayta yozildi</li>
           <li xml:lang="zh-CN">重写天气 Plasma 小程序</li>
           <li xml:lang="zh-TW">重寫天氣 Plasmoid 元件</li>
           <li>Use inline page indicator for flat mode forecasts</li>
@@ -1123,6 +1147,7 @@
           <li xml:lang="sv">Använd sidindikator på plats för prognoser i platt läge</li>
           <li xml:lang="tr">Düz kip tahminleri için satır içi sayfa göstergesi kullanılıyor.</li>
           <li xml:lang="uk">Використано індикатор вбудованої сторінки для прогнозів у простому режимі</li>
+          <li xml:lang="uz">Tekis rejimdagi ob-havo uçun satr içidagi sahifa körsatkiçidan foydalaniş</li>
           <li xml:lang="zh-CN">在扁平模式的预报中使用内嵌页面指示器</li>
           <li xml:lang="zh-TW">用行內頁面指示器顯示扁平模式預報</li>
           <li>Fix location ordering not persisting</li>
@@ -1155,6 +1180,7 @@
           <li xml:lang="sv">Rätta att platsordningen inte kvarstår</li>
           <li xml:lang="tr">Konum sıralamasının kalıcı olmaması sorunu düzeltildi.</li>
           <li xml:lang="uk">Виправлено сумісність упорядковування місць</li>
+          <li xml:lang="uz">Joylaşuv tartibi saqlanmasliği tuzatildi</li>
           <li xml:lang="zh-CN">修复了位置排序不能记忆的问题</li>
           <li xml:lang="zh-TW">修正位置排序不會儲存的問題</li>
         </ul>
@@ -1196,6 +1222,7 @@
         <p xml:lang="tr">Değişiklikler:</p>
         <p xml:lang="ug">ئۆزگىرىش:</p>
         <p xml:lang="uk">Зміни:</p>
+        <p xml:lang="uz">Özgarişlar:</p>
         <p xml:lang="zh-CN">更改：</p>
         <p xml:lang="zh-TW">變更：</p>
         <ul>
@@ -1229,6 +1256,7 @@
           <li xml:lang="sv">Omarbetade platssidan för att bättre hantera långa platsnamn</li>
           <li xml:lang="tr">Konumlar sayfası, uzun konum adlarını daha iyi işleyecek şekilde yeniden düzenlendi.</li>
           <li xml:lang="uk">Перероблено сторінку місць так, щоб на ній краще було видно довгі назви місць</li>
+          <li xml:lang="uz">Uzun joylaşuv nomlarini yaxşiroq qayta işlaş uçun joylaşuvlar sahifasi qayta işlandi</li>
           <li xml:lang="zh-CN">重构位置页面以适应长名称</li>
           <li xml:lang="zh-TW">修改位置頁面來改善對於較長的位置名稱的處理</li>
           <li>Add maximum width to dynamic forecast to better deal with widescreen</li>
@@ -1261,6 +1289,7 @@
           <li xml:lang="sv">Lägg till maximal bredd till dynamisk prognos för att bättre hantera breda bildskärmar</li>
           <li xml:lang="tr">Geniş ekranlarla daha iyi başa çıkmak için devingen tahmine maksimum genişlik eklendi.</li>
           <li xml:lang="uk">Додано максимальну ширину для динамічних прогнозів так, щоб це краще працювало на широких екранах</li>
+          <li xml:lang="uz">Keng ekranlar bilan yaxşiroq işlaş uçun dinamik ob-havoga maksimal kenglik qöşildi</li>
           <li xml:lang="zh-CN">为动态预报添加最大宽度以适应宽屏</li>
           <li xml:lang="zh-TW">為動態預報設定最大寬度來改善寬螢幕上的顯示</li>
           <li>Remove plasmoid (it is being reworked!)</li>
@@ -1293,6 +1322,7 @@
           <li xml:lang="sv">Ta bort plasmoid (den håller på att omarbetas)</li>
           <li xml:lang="tr">Plasmoid kaldırıldı (yeniden yazılıyor).</li>
           <li xml:lang="uk">Вилучено плазмоїд (переписування!)</li>
+          <li xml:lang="uz">Plazmoid olib taşlandi (u qayta işlanmoqda!)</li>
           <li xml:lang="zh-CN">移除 Plasma 小程序 (正在重写)</li>
           <li xml:lang="zh-TW">移除 Plasmoid 元件（我們正在重寫它！）</li>
           <li>Fixed default page not being loaded when new locations are added</li>
@@ -1325,6 +1355,7 @@
           <li xml:lang="sv">Rättade problemet med att standardsidan inte lästes in vid tillägg av nya platser</li>
           <li xml:lang="tr">Yeni konumlar eklendiğinde varsayılan sayfanın yüklenmemesi sorunu düzeltildi.</li>
           <li xml:lang="uk">Виправлено помилку, пов'язану із тим, що типова сторінка не завантажувалася, якщо додано нові місця</li>
+          <li xml:lang="uz">Yangi joylaşuvlar qöşilganda andoza sahifa yuklanmasliği tuzatildi</li>
           <li xml:lang="zh-CN">修复了在添加新位置时默认页面不加载的问题</li>
           <li xml:lang="zh-TW">修正新增位置時不會載入預設頁面的問題</li>
           <li>Unify application settings location</li>
@@ -1357,6 +1388,7 @@
           <li xml:lang="sv">Kombinera plats för programinställningar</li>
           <li xml:lang="tr">Uygulama ayarlarının konumu birleştirildi.</li>
           <li xml:lang="uk">Уніфіковано розташування параметрів роботи програми</li>
+          <li xml:lang="uz">Ilova sozlamalari joylaşuvini birlaştiriş</li>
           <li xml:lang="zh-CN">统一应用程序设置位置</li>
           <li xml:lang="zh-TW">統一應用程式設定位置</li>
           <li>Enable qml debugging when in debug mode</li>
@@ -1389,6 +1421,7 @@
           <li xml:lang="sv">Aktivera qml-felsökning i felsökningsläge</li>
           <li xml:lang="tr">Hata ayıklama kipindeyken QML hata ayıklamasına izin veriliyor.</li>
           <li xml:lang="uk">Уможливлено діагностику qml, якщо програма перебуває у діагностичному режимі</li>
+          <li xml:lang="uz">Sozlaş rejimida qml sozlaşni yoqiş</li>
           <li xml:lang="zh-CN">在调试模式下启用 QML 调试</li>
           <li xml:lang="zh-TW">使用除錯模式時也啟用 QML 除錯</li>
         </ul>
