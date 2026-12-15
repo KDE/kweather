@@ -144,7 +144,7 @@
     <p xml:lang="ka">კონვერგენტული ამინდის აპლიკაცია Plasma-სთვის. პროგნოზისა და სხვა ინფორმაციის საჩვენებლად გააჩნია ბრტყელი და დინამიკური/ანიმირებული ხედები.</p>
     <p xml:lang="ko">Plasma용 올인원 날씨 앱입니다. 평면, 동적, 애니메이션 보기로 일기 예보와 기타 정보를 볼 수 있습니다.</p>
     <p xml:lang="lt">Konverguojanti orų programa, skirta Plasma. Turi plokščią ir dinaminį/animuotą rodinį, skirtą atvaizduoti orų prognozes bei kitą informaciją.</p>
-    <p xml:lang="lv">Konverģenta laikapstākļu programma „Plasma“ darbvirsmai. Tai ir plakans un dinamisks/animāciju skats, parādot prognozes un citu informāciju.</p>
+    <p xml:lang="lv">Konverģenta laikapstākļu programma „Plasma“ darbvirsmai. Tai ir plakanais un dinamiskais/animētais skats prognožu un citas informācijas rādīšanai.</p>
     <p xml:lang="nb">Værmeldingsprogram for Plasma, tilpasset ulike brukergrensesnitt. Har flat og dynamiske/animerte visninger for værmeldinger og annen værinformasjon.</p>
     <p xml:lang="nl">Een convergente weer-toepassing voor Plasma. Heeft vlakke en dynamisch/geanimeerde beelden voor het tonen van weersverwachtingen en andere informatie.</p>
     <p xml:lang="nn">Vêrmeldingsprogram for Plasma, tilpassa ulike brukarflater. Hat flat og dynamiske/animerte visingar for vêrmeldingar og annan vêrinformasjon.</p>
@@ -1307,7 +1307,7 @@
           <li xml:lang="it">Rimuove il plasmoide (è in fase di rielaborazione!)</li>
           <li xml:lang="ka">პლაზმოიდის წაშლა (მიმდინარეობს მისი თავიდან დამუშავება!)</li>
           <li xml:lang="lt">Pašalintas Plasma įskiepis (jis yra perdaromas!)</li>
-          <li xml:lang="lv">Noņemts plasmoīds (tas tiek pārstrādāts!)</li>
+          <li xml:lang="lv">Noņemts plazmoīds (tas tiek pārstrādāts!)</li>
           <li xml:lang="nl">Plasmoid verwijderen (het wordt opnieuw bewerkt!)</li>
           <li xml:lang="nn">Fjerna plasmoiden (han vert revidert!)</li>
           <li xml:lang="pl">Usunięto plasmoid (jest przerabiany!)</li>
@@ -1340,7 +1340,7 @@
           <li xml:lang="it">Risolto il problema per cui la pagina predefinita non veniva caricata quando venivano aggiunte nuove posizioni</li>
           <li xml:lang="ka">გასწორდა ნაგულისხმევი გვერდის არჩატვირთვა ახალი მდებარეობების დამატებისას</li>
           <li xml:lang="lt">Fiksuotas numatytasis puslapis nebuvo įkeliamas, kai buvo pridėtos naujos vietos</li>
-          <li xml:lang="lv">Novērsta situācija, kad lapa neielādējas, pievienojot jaunas atrašanās vietas</li>
+          <li xml:lang="lv">Novērsta situācija, kad noklusējuma lapa neielādējas, pievienojot jaunas atrašanās vietas</li>
           <li xml:lang="nl">Opgelost: de standaardpagina werd niet geladen wanneer nieuwe locaties werden toegevoegd.</li>
           <li xml:lang="nn">Retta feil med at standardsida ikkje var lasta når nye stadar vert lagde til</li>
           <li xml:lang="pl">Naprawiono niewczytywanie strony głównej po dodaniu nowych lokalizacji</li>
