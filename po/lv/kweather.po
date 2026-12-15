@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the kweather package.
 #
 # SPDX-FileCopyrightText: 2024-2026 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kweather\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-10-08 00:50+0000\n"
-"PO-Revision-Date: 2026-11-23 14:14+0200\n"
-"Last-Translator: Toms Trasūns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-13 10:32+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -120,7 +121,7 @@ msgstr "Konverģenta laikapstākļu programma „Plasma“ darbvirsmai"
 #: main.cpp:52
 #, kde-format
 msgid "© 2020-2024 Plasma Development Team"
-msgstr "© 2020—2024 „Plasma“ izstrādātāju komanda"
+msgstr "© 2020–2024 „Plasma“ izstrādātāju komanda"
 
 #: main.cpp:54
 #, kde-format
@@ -136,8 +137,7 @@ msgstr "Devin Lin"
 #, kde-format
 msgid "No location found on system, please add some in kweather"
 msgstr ""
-"Sistēmā nav atrasta informācija par vietu, pievienojiet to „kweather“ "
-"programmā"
+"Sistēmā nav atrasta neviena vieta. Pievienojiet to programmā „kweather“"
 
 #: plasmoid/LocationSelector.qml:45
 #, kde-format
@@ -197,7 +197,7 @@ msgstr "Ik stundu"
 #: qml/forecast/flat/FlatLocationForecast.qml:94
 #, kde-format
 msgid "Updated at %1"
-msgstr "Atjaunošanas laiks %1"
+msgstr "Atjaunināts %1"
 
 #: qml/forecast/dynamic/DynamicForecastHeader.qml:57
 #: qml/ForecastContainerPage.qml:55
@@ -225,7 +225,7 @@ msgstr "Iestatījumi"
 #: qml/ForecastContainerPage.qml:67
 #, kde-format
 msgid "Refresh"
-msgstr "Pārlādēt"
+msgstr "Atsvaidzināt"
 
 #: qml/forecast/dynamic/DynamicForecastPage.qml:73
 #: qml/forecast/flat/FlatLocationForecast.qml:43
@@ -271,7 +271,7 @@ msgstr "Neizdodas savienoties"
 #: qml/locationslist/AddLocationListView.qml:99
 #, kde-format
 msgid "Search for a location"
-msgstr "Meklē vietu"
+msgstr "Meklēt vietu"
 
 #: qml/locationslist/AddLocationListView.qml:128
 #, kde-format
@@ -286,7 +286,7 @@ msgstr "Pievienot vietu"
 #: qml/locationslist/LocationsListView.qml:69
 #, kde-format
 msgid "Unable to fetch timezone information"
-msgstr "Neizdodas izgūt informāciju no laika zonas"
+msgstr "Neizdodas iegūt laika joslas informāciju"
 
 #: qml/locationslist/LocationsListView.qml:80
 #, kde-format
@@ -335,7 +335,7 @@ msgstr "mmHg"
 #: qml/settings/SettingsComponent.qml:24
 #, kde-format
 msgid "General"
-msgstr "Pamats"
+msgstr "Vispārīgi"
 
 #: qml/settings/SettingsComponent.qml:31
 #, kde-format
@@ -438,13 +438,13 @@ msgid ""
 "Built by the community, and powered by data from the Norwegian "
 "Meteorological Institute."
 msgstr ""
-"Veidojusi kopiena un izmanto Norvēģijas meteoroloģiskā institūta sniegtos "
-"laikapstākļus datus."
+"Veidojusi kopiena; izmanto Norvēģijas meteoroloģiskā institūta sniegtos "
+"laikapstākļu datus."
 
 #: qml/SetupWizard.qml:311
 #, kde-format
 msgid "Get Started"
-msgstr "Sāciet"
+msgstr "Sākt"
 
 #: qml/SetupWizard.qml:412
 #, kde-format
@@ -454,7 +454,7 @@ msgstr "Atpakaļ"
 #: qml/SetupWizard.qml:431
 #, kde-format
 msgid "Next"
-msgstr "Nākamais"
+msgstr "Tālāk"
 
 #: qml/SetupWizard.qml:455
 #, kde-format
