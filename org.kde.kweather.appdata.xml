@@ -1180,7 +1180,7 @@
           <li xml:lang="sv">Rätta att platsordningen inte kvarstår</li>
           <li xml:lang="tr">Konum sıralamasının kalıcı olmaması sorunu düzeltildi.</li>
           <li xml:lang="uk">Виправлено сумісність упорядковування місць</li>
-          <li xml:lang="uz">Joylaşuv tartibi saqlanmasliği tuzatildi</li>
+          <li xml:lang="uz">Joylaşuv tartibi saqlanmasligi tuzatildi</li>
           <li xml:lang="zh-CN">修复了位置排序不能记忆的问题</li>
           <li xml:lang="zh-TW">修正位置排序不會儲存的問題</li>
         </ul>
@@ -1355,7 +1355,7 @@
           <li xml:lang="sv">Rättade problemet med att standardsidan inte lästes in vid tillägg av nya platser</li>
           <li xml:lang="tr">Yeni konumlar eklendiğinde varsayılan sayfanın yüklenmemesi sorunu düzeltildi.</li>
           <li xml:lang="uk">Виправлено помилку, пов'язану із тим, що типова сторінка не завантажувалася, якщо додано нові місця</li>
-          <li xml:lang="uz">Yangi joylaşuvlar qöşilganda andoza sahifa yuklanmasliği tuzatildi</li>
+          <li xml:lang="uz">Yangi joylaşuvlar qöşilganda andoza sahifa yuklanmasligi tuzatildi</li>
           <li xml:lang="zh-CN">修复了在添加新位置时默认页面不加载的问题</li>
           <li xml:lang="zh-TW">修正新增位置時不會載入預設頁面的問題</li>
           <li>Unify application settings location</li>
